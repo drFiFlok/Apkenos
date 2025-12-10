@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Apken</string>
+    <string name="loginText" translatable="false">Login...</string>
+    <string name="passwordText">Password...</string>
+    <string name="buttonLoginText">Login</string>
+    <string name="buttonRegister">Register</string>
+    <string name="emailText" translatable="false">E-mail...</string>
+    <string name="buttonSubmit">Submit</string>
+    <string name="buttonAddRestaurant">Add new restaurant</string>
+    <string name="errorTitle">Error!</string>
+    <string name="errorEmptyFields">The fields should not be empty</string>
+    <string name="errorLoginincorrect">Login and/ or password is not correct</string>
+    <string name="infoRegisterSuccessful">Your account has been register. You may now login.</string>
+    <string name="errorAccountExists">Account exists</string>
+    <string name="inputRestaurantName">Restaurant name</string>
+    <string name="inputRestaurantPhone">Phone number...</string>
+    <string name="buttonGps">Get GPS position</string>
+    <string name="restaurantAdded">a new restaurant added</string>
+    <string name="errorAPI">Error! Something bad happend</string>
+    <string name="title_activity_map">Map</string>
+</resources>

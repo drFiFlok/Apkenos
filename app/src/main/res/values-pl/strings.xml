@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apken</string>
+    <string name="passwordText">Hasło...</string>
+    <string name="buttonLoginText">Zaloguj</string>
+    <string name="buttonRegister">Zarejestruj</string>
+    <string name="buttonSubmit">Zatwierdź</string>
+    <string name="buttonAddRestaurant">Dodaj restaurację</string>
+    <string name="errorTitle">Błąd</string>
+    <string name="errorEmptyFields">Pole nie powinno być puste</string>
+    <string name="errorLoginincorrect">Nieprawidłowa nazwa użytkownika i/lub hasło</string>
+    <string name="errorAccountExists">konto o podanym loginie już istnieje</string>
+    <string name="infoRegisterSuccessful">Konto zostało zarejestrowane i możesz się zalogować.</string>
+    <string name="inputRestaurantName">Nazwa restauracji</string>
+    <string name="inputRestaurantPhone">Numer telefonu</string>
+    <string name="buttonGps">Pobierz pozycję GPS</string>
+    <string name="restaurantAdded">Nowa restauracja została dodana</string>
+    <string name="errorAPI">Coś poszło nie tak :(</string>
+</resources>
